@@ -1,0 +1,133 @@
+{
+  "total_records": 2070,
+  "date_range": {
+    "start": "2023-06-01",
+    "end": "2024-12-31"
+  },
+  "ticker_performance": [
+    {
+      "ticker": "NVDA",
+      "sector": "Semiconductors",
+      "start_price": 37.08,
+      "end_price": 269.7,
+      "total_return_pct": 627.35,
+      "annualized_return_pct": 235.59,
+      "annualized_volatility_pct": 43.49,
+      "return_vol_ratio": 5.42,
+      "max_drawdown_pct": -24.07,
+      "best_day_pct": 6.64,
+      "worst_day_pct": -6.39,
+      "avg_daily_volume_m": 776.59,
+      "latest_rsi_14": 66.9,
+      "golden_cross_active": true
+    },
+    {
+      "ticker": "AMZN",
+      "sector": "E-Commerce & Cloud",
+      "start_price": 121.07,
+      "end_price": 372.31,
+      "total_return_pct": 207.52,
+      "annualized_return_pct": 98.46,
+      "annualized_volatility_pct": 30.31,
+      "return_vol_ratio": 3.25,
+      "max_drawdown_pct": -22.01,
+      "best_day_pct": 5.85,
+      "worst_day_pct": -5.89,
+      "avg_daily_volume_m": 70.87,
+      "latest_rsi_14": 77.3,
+      "golden_cross_active": true
+    },
+    {
+      "ticker": "MSFT",
+      "sector": "Cloud & AI",
+      "start_price": 324.19,
+      "end_price": 847.54,
+      "total_return_pct": 161.43,
+      "annualized_return_pct": 79.75,
+      "annualized_volatility_pct": 22.74,
+      "return_vol_ratio": 3.51,
+      "max_drawdown_pct": -11.94,
+      "best_day_pct": 3.65,
+      "worst_day_pct": -4.28,
+      "avg_daily_volume_m": 35.05,
+      "latest_rsi_14": 50.7,
+      "golden_cross_active": false
+    },
+    {
+      "ticker": "GOOGL",
+      "sector": "Digital & AI",
+      "start_price": 123.82,
+      "end_price": 271.24,
+      "total_return_pct": 119.06,
+      "annualized_return_pct": 61.36,
+      "annualized_volatility_pct": 25.99,
+      "return_vol_ratio": 2.36,
+      "max_drawdown_pct": -20.51,
+      "best_day_pct": 4.64,
+      "worst_day_pct": -4.52,
+      "avg_daily_volume_m": 39.56,
+      "latest_rsi_14": 28.2,
+      "golden_cross_active": true
+    },
+    {
+      "ticker": "AAPL",
+      "sector": "Consumer Tech",
+      "start_price": 179.44,
+      "end_price": 325.28,
+      "total_return_pct": 81.28,
+      "annualized_return_pct": 43.76,
+      "annualized_volatility_pct": 24.32,
+      "return_vol_ratio": 1.8,
+      "max_drawdown_pct": -17.79,
+      "best_day_pct": 5.48,
+      "worst_day_pct": -5.57,
+      "avg_daily_volume_m": 79.85,
+      "latest_rsi_14": 66.3,
+      "golden_cross_active": true
+    }
+  ],
+  "return_correlation_matrix": {
+    "AAPL": {
+      "AAPL": 1.0,
+      "AMZN": 0.405,
+      "GOOGL": 0.409,
+      "MSFT": 0.427,
+      "NVDA": 0.401
+    },
+    "AMZN": {
+      "AAPL": 0.405,
+      "AMZN": 1.0,
+      "GOOGL": 0.337,
+      "MSFT": 0.456,
+      "NVDA": 0.379
+    },
+    "GOOGL": {
+      "AAPL": 0.409,
+      "AMZN": 0.337,
+      "GOOGL": 1.0,
+      "MSFT": 0.5,
+      "NVDA": 0.376
+    },
+    "MSFT": {
+      "AAPL": 0.427,
+      "AMZN": 0.456,
+      "GOOGL": 0.5,
+      "MSFT": 1.0,
+      "NVDA": 0.427
+    },
+    "NVDA": {
+      "AAPL": 0.401,
+      "AMZN": 0.379,
+      "GOOGL": 0.376,
+      "MSFT": 0.427,
+      "NVDA": 1.0
+    }
+  },
+  "key_insights": [
+    "Analyzed 2,070 cleaned OHLCV records across 5 tickers from 2023-06-01 to 2024-12-31.",
+    "Top total return leader is NVDA (+627.35% cumulative return).",
+    "Best risk-adjusted Return/Volatility ratio belongs to NVDA (5.42).",
+    "Lowest annualized volatility is MSFT (22.74%), offering steadier trend behavior.",
+    "4 of 5 tickers currently show a bullish Golden Cross (MA_20 > MA_50)."
+  ]
+}

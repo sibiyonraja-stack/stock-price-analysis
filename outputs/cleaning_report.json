@@ -1,0 +1,35 @@
+{
+  "raw_row_count": 2072,
+  "cleaned_row_count": 2070,
+  "duplicate_date_ticker_found": 2,
+  "rows_removed": 2,
+  "missing_values_before": {
+    "Date": 0,
+    "Ticker": 0,
+    "Sector": 0,
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 1,
+    "Adj_Close": 0,
+    "Volume": 2
+  },
+  "missing_values_after": {
+    "Date": 0,
+    "Ticker": 0,
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 0,
+    "Volume": 0,
+    "MA_20": 0,
+    "RSI_14": 0
+  },
+  "cleaning_steps_applied": [
+    "Removed duplicate (Date, Ticker) trading records and sorted chronologically",
+    "Forward-filled/back-filled missing OHLC prices per ticker",
+    "Imputed missing Volume values with per-ticker median volume",
+    "Enforced OHLC invariants (High >= max(Open, Close) and Low <= min(Open, Close))",
+    "Engineered MA_20, MA_50, EMA/MACD, RSI_14, Volatility_20D, Golden_Cross, and Normalized_Index"
+  ]
+}
